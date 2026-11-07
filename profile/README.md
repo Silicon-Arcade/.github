@@ -22,3 +22,19 @@ Three chapters and an essay are free to read in full at
 episode that steps a 6502 through its first program one instruction at a time,
 with the registers and memory changing as it goes.
 
+## Trademarks and independence
+
+This repository and the emulator in it are independent work, written for
+the book *6502 Construction Set*. They are not affiliated with,
+authorized by, or endorsed by MOS Technology, its successors in title,
+or the owner of any other name used here.
+
+Product and company names in this repository, among them MOS Technology,
+Rust, OpenGL and MicroChess, are the trademarks or registered trademarks
+of their respective owners. They appear here editorially, to identify
+the hardware and software described. No claim is made to any of them.
+
+No ROM images or commercial software are distributed with this
+repository. Klaus Dormann's test suites and Peter Jennings's MicroChess
+are not included either; *The conformance suites* and *MicroChess* above
+say where to get them.
