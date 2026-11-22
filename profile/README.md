@@ -18,7 +18,7 @@ the code rather than only read it. Five opcodes, a 64 KB bus, a memory-mapped
 output port, four unit tests, and no dependencies.
 
 Three chapters and an essay are free to read in full at
-[**silicon-arcade.com**](https://silicon-arcade.com), alongside an animated
+[**silicon-arcade.com**](https://silicon-arcade.com/?utm_source=github&utm_medium=profile&utm_campaign=org-profile), alongside an animated
 episode that steps a 6502 through its first program one instruction at a time,
 with the registers and memory changing as it goes.
 
