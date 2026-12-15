@@ -22,6 +22,9 @@ Three chapters and an essay are free to read in full at
 episode that steps a 6502 through its first program one instruction at a time,
 with the registers and memory changing as it goes.
 
+If you are starting with the second book and want the code from the first book
+then start with [**book2-start**](https://github.com/Silicon-Arcade/book2-start).
+
 ## Trademarks and independence
 
 This repository, the emulators it holds and the books they accompany,
