@@ -24,17 +24,32 @@ with the registers and memory changing as it goes.
 
 ## Trademarks and independence
 
-This repository and the emulator in it are independent work, written for
-the book *6502 Construction Set*. They are not affiliated with,
-authorized by, or endorsed by MOS Technology, its successors in title,
-or the owner of any other name used here.
+This repository, the emulators it holds and the books they accompany,
+*6502 Construction Set* and *BBC Micro Expansion Set*, are independent
+work. They are not affiliated with, authorized by, endorsed by, or
+connected to the British Broadcasting Corporation, Acorn Computers, MOS
+Technology, their successors in title, or the owner of any other name
+used here.
 
-Product and company names in this repository, among them MOS Technology,
-Rust, OpenGL and MicroChess, are the trademarks or registered trademarks
-of their respective owners. They appear here editorially, to identify
-the hardware and software described. No claim is made to any of them.
+Product and company names used here are the trademarks or registered
+trademarks of their respective owners. Among them are BBC and BBC Micro,
+Acorn and Acornsoft; MOS Technology, Rockwell, Motorola, Mullard and
+Texas Instruments; Rust and OpenGL; and Microchess, *Elite* and any other
+programs or games we reference. They appear here editorially, to identify
+the machines, chips and software described. No claim is made to any of
+them.
 
-No ROM images or commercial software are distributed with this
-repository. Klaus Dormann's test suites and Peter Jennings's MicroChess
-are not included either; *The conformance suites* and *MicroChess* above
-say where to get them.
+No proprietary ROM images or commercial software are distributed with
+this repository. The BBC emulator runs the Acorn operating system and
+BASIC ROMs you supply yourself; the HostFS ROM it also uses is built by
+this project. Obtaining those ROMs, and the right to use them, is your
+responsibility.
+
+Third-party programs that the books work with are not included either.
+Klaus Dormann's 6502 test suites and Peter Jennings's Microchess (1976)
+are covered in Book 1, Builds 26 and 30, which say where to get them.
+
+*Elite* was written by Ian Bell and David Braben and published by
+Acornsoft in 1984. Book 2's Build 21 works from Elite-A, Angus Duggan's
+1997 extension of it. Rights in all of these programs belong to their
+respective authors and rights holders.
