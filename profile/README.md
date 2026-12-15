@@ -1,6 +1,6 @@
 # Silicon Arcade
 
-Silicon Arcade is where the machines of the eighties get taken apart and
+Silicon Arcade is where the machines of the eighties like the BBC Micro get taken apart and
 rebuilt as software. It is the home of **6502 Construction Set**, a two-volume
 build-along in Rust: the first volume builds a cycle-accurate 6502 processor
 from the datasheet up, and the second builds a machine compatible with the BBC
